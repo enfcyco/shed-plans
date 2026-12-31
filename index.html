@@ -144,7 +144,7 @@
 
       .finished-grid {
         display: grid;
-        grid-template-columns: 1.25fr 1fr 0.72fr;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
         gap: 14px;
       }
 
@@ -219,6 +219,47 @@
         fill: #3d4851;
         font-size: 12px;
         font-weight: 700;
+      }
+
+      .draft-outline {
+        fill: #fffefa;
+        stroke: #344756;
+        stroke-width: 2;
+      }
+
+      .draft-roof {
+        fill: #202324;
+        stroke: #101515;
+        stroke-width: 2;
+      }
+
+      .draft-glazing {
+        fill: #dcecf2;
+        stroke: #315c80;
+        stroke-width: 2;
+      }
+
+      .draft-door {
+        fill: #f5f2eb;
+        stroke: #344756;
+        stroke-width: 2;
+      }
+
+      .draft-dimension {
+        fill: none;
+        stroke: #53616c;
+        stroke-width: 1.4;
+      }
+
+      .draft-note {
+        fill: #315c80;
+        font-size: 13px;
+        font-weight: 700;
+      }
+
+      .draft-caption {
+        fill: #53616c;
+        font-size: 12px;
       }
 
       .step-heading {
@@ -703,88 +744,177 @@
       </header>
 
       <section class="card" aria-labelledby="finished-title">
-        <h2 id="finished-title">Finished Look — Overall Sketches (Base Box + Option A Door + Option B Sidelights)</h2>
+        <h2 id="finished-title">Architectural Elevations &amp; Roof Plan</h2>
+        <p>Dimensioned elevations use one scale: 8' × 4' footprint, 8' front wall, 6' rear wall, and a 6:12 single-slope roof. Option B glazing is on the 8' front wall; Option A door is on the right 4' side wall.</p>
         <div class="finished-grid">
           <figure class="drawing">
-            <h3>3/4 Perspective View (All Options)</h3>
-            <svg viewBox="0 0 600 340" role="img" aria-labelledby="perspective-title perspective-desc">
-              <title id="perspective-title">Perspective sketch of the finished shed</title>
-              <desc id="perspective-desc">A white ribbed shed with two clear panels high on the front wall and a full-size Z-braced door on the 4-foot side wall.</desc>
+            <h3>3/4 View · Options A + B</h3>
+            <svg viewBox="0 0 600 380" role="img" aria-labelledby="perspective-title perspective-desc">
+              <title id="perspective-title">Three-quarter view of the 8 by 4 foot shed</title>
+              <desc id="perspective-desc">A single-slope shed with two 36-inch square clear panels on the 8-foot front wall and a 36 by 68 inch Z-braced door on the right 4-foot side wall.</desc>
               <defs>
-                <pattern id="wall-ribs" width="12" height="12" patternUnits="userSpaceOnUse">
+                <pattern id="perspective-ribs" width="12" height="12" patternUnits="userSpaceOnUse">
                   <path d="M3 0v12M9 0v12" stroke="#d3d9d8" stroke-width="1" />
                 </pattern>
               </defs>
-              <path class="roof" d="M70 95 370 95 493 48 195 48Z" />
-              <path class="building" d="M83 106 370 106 370 285 83 285Z" />
-              <path d="M83 106 370 106 370 285 83 285Z" fill="url(#wall-ribs)" />
-              <path class="building" d="m370 106 106-41v178l-106 42Z" />
-              <path d="m370 106 106-41v178l-106 42Z" fill="url(#wall-ribs)" />
-              <path class="window" d="M110 113h104v67H110zM214 113h104v67H214z" />
-              <path d="M214 113v67" stroke="#527b9a" stroke-width="2" />
-              <path d="m382 280 80-31V126l-80 31Z" fill="#fff" stroke="#42515c" stroke-width="3" />
-              <path d="m389 273 66-26V133l-66 26Z" fill="#f3f4f1" stroke="#73818b" stroke-width="2" />
-              <path d="m450 242-58-79" fill="none" stroke="#9d805e" stroke-width="5" />
-              <path d="m450 157 10-4v7l-10 4zm0 39 10-4v7l-10 4zm0 39 10-4v7l-10 4z" fill="#384550" />
-              <path d="m390 197 8-3v15l-8 3z" fill="#384550" />
-              <circle cx="394" cy="204" r="2" fill="#b6a58e" />
-              <path d="M83 285h287m0 0 106-42" fill="none" stroke="#42515c" stroke-width="5" />
-              <path d="M102 285v15m239-15v15m49-20v15m72-44v15" stroke="#57646b" stroke-width="9" />
-              <path class="dimension" d="M83 316h287m-287-5v10m287-10v10" />
-              <text class="dim-label" x="226" y="334" text-anchor="middle">8'-0" (96")</text>
-              <text class="dim-label" x="525" y="180" transform="rotate(-21 525 180)">4'-0" (48")</text>
+              <path class="draft-roof" d="M75 60 345 60 525 105 255 105z" />
+              <path class="draft-outline" d="M120 67h240v240H120z" />
+              <path d="M120 67h240v240H120z" fill="url(#perspective-ribs)" />
+              <path class="draft-outline" d="m360 67 120 30v180l-120 30z" />
+              <path d="m360 67 120 30v180l-120 30z" fill="url(#perspective-ribs)" />
+              <path class="draft-glazing" d="M150 77h90v90h-90zM240 77h90v90h-90z" />
+              <path d="M240 77v90" stroke="#315c80" stroke-width="2" />
+              <path class="draft-door" d="M375 133 465 111v170l-90 22z" />
+              <path d="M381 139 459 120v151l-78 19z" fill="none" stroke="#78858c" stroke-width="1.5" />
+              <path d="m384 296 64-160" fill="none" stroke="#9d805e" stroke-width="4" />
+              <path d="m375 156-7 2v15l7-2m0 31-7 2v15l7-2m0 31-7 2v15l7-2" fill="#384550" />
+              <path d="m456 127 9-4v7l-9 4m0 39 9-4v7l-9 4m0 39 9-4v7l-9 4" fill="#384550" />
+              <path d="M120 307h240m0 0 72-30" fill="none" stroke="#42515c" stroke-width="2" />
+              <path class="draft-dimension" d="M120 345h240m-240-5v10m240-10v10" />
+              <text class="dim-label" x="240" y="364" text-anchor="middle">8'-0" (96") FRONT</text>
+              <text class="draft-note" x="240" y="190" text-anchor="middle">2 × 36" × 36"</text>
+              <text class="draft-caption" x="240" y="207" text-anchor="middle">clear panels · front wall</text>
+              <text class="draft-caption" x="477" y="178" transform="rotate(14 477 178)">6'-0" REAR</text>
+              <text class="draft-caption" x="459" y="66" text-anchor="middle">single-slope roof</text>
             </svg>
-            <figcaption>White Pro-Rib® walls · Midnight Black roof · Two clear panels high on the front wall · 36" × 68" side door</figcaption>
+            <figcaption>Option B glazing faces front; Option A door is on the right 4' wall.</figcaption>
           </figure>
 
           <figure class="drawing">
-            <h3>Front Elevation (8' Wide)</h3>
-            <svg viewBox="0 0 420 340" role="img" aria-label="Front elevation with two clear sidelights and nine-foot-wide roof">
-              <path class="roof" d="M49 49h322v24H49z" />
-              <path class="building" d="M65 74h290v218H65z" />
-              <path d="M65 74h290v218H65z" fill="url(#wall-ribs)" />
-              <path class="window" d="M98 83h105v81H98zM217 83h105v81H217z" />
-              <path d="M210 83v81" stroke="#416789" stroke-width="2" />
-              <path class="dimension" d="M65 312h290m-290-6v12m290-12v12" />
-              <text class="dim-label" x="210" y="331" text-anchor="middle">8'-0" Wide × 8'-0" Tall</text>
-              <text class="dim-label" x="210" y="35" text-anchor="middle">9'-0" Black Roof (6" overhangs)</text>
-              <path d="M81 292v12m96-12v12m96-12v12m66-12v12" stroke="#59636d" stroke-width="10" />
+            <h3>Front Elevation · 8' × 8'</h3>
+            <svg viewBox="0 0 600 380" role="img" aria-label="Scaled front elevation, 8 feet wide by 8 feet tall, with two 36 inch square clear panels centered high on the wall">
+              <defs>
+                <pattern id="front-ribs" width="15" height="15" patternUnits="userSpaceOnUse">
+                  <path d="M4 0v15M11 0v15" stroke="#d3d9d8" stroke-width="1" />
+                </pattern>
+                <marker id="front-arrow" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto-start-reverse">
+                  <path d="M0 0 7 3.5 0 7z" fill="#53616c" />
+                </marker>
+              </defs>
+              <rect class="draft-roof" x="137" y="47" width="270" height="12" />
+              <rect class="draft-outline" x="152" y="59" width="240" height="240" />
+              <rect x="152" y="59" width="240" height="240" fill="url(#front-ribs)" />
+              <rect class="draft-glazing" x="182" y="69" width="90" height="90" />
+              <rect class="draft-glazing" x="272" y="69" width="90" height="90" />
+              <path d="M272 69v90" fill="none" stroke="#315c80" stroke-width="1.5" />
+              <path class="draft-dimension" d="M152 328h240M122 59v240M137 35h270" marker-start="url(#front-arrow)" marker-end="url(#front-arrow)" />
+              <path class="draft-dimension" d="M152 299v34m240-34v34M122 59h-12m12 240h-12M137 47V35m270 12V35" />
+              <path class="draft-dimension" d="M137 35h270" marker-start="url(#front-arrow)" marker-end="url(#front-arrow)" />
+              <text class="dim-label" x="272" y="349" text-anchor="middle">8'-0" (96")</text>
+              <text class="dim-label" x="100" y="179" text-anchor="middle" transform="rotate(-90 100 179)">8'-0" (96")</text>
+              <text class="dim-label" x="272" y="29" text-anchor="middle">9'-0" ROOF · 6" OVERHANG EACH SIDE</text>
+              <text class="draft-note" x="227" y="113" text-anchor="middle">36" × 36"</text>
+              <text class="draft-note" x="317" y="113" text-anchor="middle">36" × 36"</text>
+              <text class="draft-caption" x="272" y="179" text-anchor="middle">OPTION B · CLEAR POLYCARBONATE</text>
+              <text class="draft-caption" x="272" y="197" text-anchor="middle">4" BELOW EAVE</text>
             </svg>
-            <figcaption>Optional pair of adjacent 36" × 3' clear panels, positioned high under the front eave.</figcaption>
+            <figcaption>Two 3' × 3' panels are centered side by side, with 12" margins at each end.</figcaption>
           </figure>
 
           <figure class="drawing">
-            <h3>Side Elevation (4' Deep)</h3>
-            <svg viewBox="0 0 300 340" role="img" aria-label="Side elevation showing the single pitch roof and optional side door">
-              <path class="roof" d="m39 60 224 80-8 22L31 82Z" />
-              <path class="building" d="M48 83 238 150v142H48Z" />
-              <path d="M48 83 238 150v142H48Z" fill="url(#wall-ribs)" />
-              <path d="M80 292V151h140v141Z" fill="#fff" stroke="#42515c" stroke-width="3" />
-              <path d="M87 285V158h126v127Z" fill="#f3f4f1" stroke="#73818b" stroke-width="2" />
-              <path d="m207 278-112-112" fill="none" stroke="#9d805e" stroke-width="5" />
-              <path d="M202 171h10v15h-10m0 43h10v15h-10m0 30h10v15h-10" fill="#384550" />
-              <path d="M205 175h4v8h-4m0 43h4v8h-4m0 30h4v8h-4" fill="#b6a58e" />
-              <path d="M88 211h10v4H88" fill="#384550" />
-              <text x="149" y="226" fill="#315c91" font-size="11" font-weight="700" text-anchor="middle">36" × 68" Door</text>
-              <text class="dim-label" x="24" y="201" transform="rotate(-90 24 201)">8'-0" Front</text>
-              <text class="dim-label" x="263" y="215" transform="rotate(-90 263 215)">6'-0" Back</text>
-              <text class="dim-label" x="145" y="322" text-anchor="middle">4'-0" Deep (6:12 Pitch)</text>
-              <path d="M62 292v12m151-12v12" stroke="#59636d" stroke-width="10" />
+            <h3>Right-Side Elevation · 4' Deep</h3>
+            <svg viewBox="100 0 420 380" role="img" aria-label="Scaled right-side elevation showing the 8 foot front, 6 foot back, 6 to 12 roof pitch, and centered 36 by 68 inch door">
+              <defs>
+                <pattern id="side-ribs" width="15" height="15" patternUnits="userSpaceOnUse">
+                  <path d="M4 0v15M11 0v15" stroke="#d3d9d8" stroke-width="1" />
+                </pattern>
+                <marker id="side-arrow" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto-start-reverse">
+                  <path d="M0 0 7 3.5 0 7z" fill="#53616c" />
+                </marker>
+              </defs>
+              <path class="draft-roof" d="m208 56 150 60 7 11-150-60z" />
+              <path class="draft-outline" d="M223 67 343 127v180H223z" />
+              <path d="M223 67 343 127v180H223z" fill="url(#side-ribs)" />
+              <path class="draft-door" d="M238 137h90v170h-90z" />
+              <path d="M244 143h78v158h-78z" fill="none" stroke="#78858c" stroke-width="1.5" />
+              <path d="M244 301 316 143" fill="none" stroke="#9d805e" stroke-width="4" />
+              <path d="M238 157h-7v13h7m0 37h-7v13h7m0 37h-7v13h7" fill="#384550" />
+              <path d="M320 151h8v13h-8m0 37h8v13h-8m0 37h8v13h-8" fill="#384550" />
+              <circle cx="324" cy="158" r="2" fill="#b6a58e" />
+              <circle cx="324" cy="208" r="2" fill="#b6a58e" />
+              <circle cx="324" cy="258" r="2" fill="#b6a58e" />
+              <path class="draft-dimension" d="M223 346h120M193 67v240M373 127v180M238 322h90M357 137v170" marker-start="url(#side-arrow)" marker-end="url(#side-arrow)" />
+              <path class="draft-dimension" d="M223 307v47m120-47v47M193 67h30m-30 240h30m120-180h20m-20 180h20M238 307v15m90-15v15M328 137h29m-29 170h29" />
+              <text class="dim-label" x="283" y="335" text-anchor="middle">36" DOOR</text>
+              <text class="dim-label" x="283" y="373" text-anchor="middle">4'-0" (48") DEEP</text>
+              <text class="dim-label" x="171" y="187" text-anchor="middle" transform="rotate(-90 171 187)">8'-0" FRONT</text>
+              <text class="dim-label" x="397" y="217" text-anchor="middle" transform="rotate(-90 397 217)">6'-0" BACK</text>
+              <text class="dim-label" x="375" y="217" text-anchor="middle" transform="rotate(-90 375 217)">68"</text>
+              <text class="draft-caption" x="283" y="34" text-anchor="middle">6:12 pitch · wall height falls 24" over 48"</text>
+              <text class="draft-note" x="283" y="50" text-anchor="middle">OPTION A · 36" × 68" Z-BRACED DOOR</text>
             </svg>
-            <figcaption>Roof slopes down from the 8' front to the 6' back.</figcaption>
+            <figcaption>Door is centered on the 4' side wall; its top clears the sloping roof.</figcaption>
           </figure>
 
           <figure class="drawing">
-            <h3>Top / Roof Plan View</h3>
-            <svg viewBox="0 0 320 210" role="img" aria-label="Roof plan with two 4 by 6 foot cassettes">
-              <rect x="52" y="33" width="216" height="144" fill="#25292a" stroke="#111" stroke-width="2" />
-              <rect x="68" y="47" width="184" height="116" fill="none" stroke="#f4f4f2" stroke-width="2" stroke-dasharray="6 5" />
-              <path d="M160 33v144M124 47v116M196 47v116" stroke="#767b7d" stroke-width="2" />
-              <text x="160" y="96" fill="#fff" font-size="15" font-weight="700" text-anchor="middle">8' × 4' Box</text>
-              <text x="160" y="116" fill="#fff" font-size="12" text-anchor="middle">(dashed underneath)</text>
-              <text class="dim-label" x="160" y="196" text-anchor="middle">Two 4' × 6' cassettes · 9' × 6' metal</text>
+            <h3>Rear Elevation · 8' × 6'</h3>
+            <svg viewBox="0 0 600 380" role="img" aria-label="Scaled rear elevation, 8 feet wide by 6 feet tall, with solid wall and roof overhangs">
+              <defs>
+                <pattern id="rear-ribs" width="15" height="15" patternUnits="userSpaceOnUse">
+                  <path d="M4 0v15M11 0v15" stroke="#d3d9d8" stroke-width="1" />
+                </pattern>
+                <marker id="rear-arrow" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto-start-reverse">
+                  <path d="M0 0 7 3.5 0 7z" fill="#53616c" />
+                </marker>
+              </defs>
+              <rect class="draft-roof" x="137" y="113" width="270" height="12" />
+              <rect class="draft-outline" x="152" y="125" width="240" height="180" />
+              <rect x="152" y="125" width="240" height="180" fill="url(#rear-ribs)" />
+              <path class="draft-dimension" d="M152 332h240M122 125v180" marker-start="url(#rear-arrow)" marker-end="url(#rear-arrow)" />
+              <path class="draft-dimension" d="M152 305v34m240-34v34M122 125h-12m12 180h-12" />
+              <text class="dim-label" x="272" y="352" text-anchor="middle">8'-0" (96")</text>
+              <text class="dim-label" x="100" y="215" text-anchor="middle" transform="rotate(-90 100 215)">6'-0" (72")</text>
+              <text class="draft-caption" x="272" y="224" text-anchor="middle">solid rear wall · no openings</text>
+              <text class="draft-caption" x="272" y="102" text-anchor="middle">roof projects 6" past each side</text>
             </svg>
-            <figcaption>Metal overhangs 6" on each side.</figcaption>
+            <figcaption>Solid 8' rear wall is 24" lower than the front wall.</figcaption>
+          </figure>
+
+          <figure class="drawing">
+            <h3>Left-Side Elevation · Solid Wall</h3>
+            <svg viewBox="100 0 420 380" role="img" aria-label="Scaled left-side elevation showing the single-slope roof and solid wall without a door opening">
+              <defs>
+                <pattern id="left-ribs" width="15" height="15" patternUnits="userSpaceOnUse">
+                  <path d="M4 0v15M11 0v15" stroke="#d3d9d8" stroke-width="1" />
+                </pattern>
+                <marker id="left-arrow" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto-start-reverse">
+                  <path d="M0 0 7 3.5 0 7z" fill="#53616c" />
+                </marker>
+              </defs>
+              <path class="draft-roof" d="m208 56 150 60 7 11-150-60z" />
+              <path class="draft-outline" d="M223 67 343 127v180H223z" />
+              <path d="M223 67 343 127v180H223z" fill="url(#left-ribs)" />
+              <path class="draft-dimension" d="M223 346h120M193 67v240M373 127v180" marker-start="url(#left-arrow)" marker-end="url(#left-arrow)" />
+              <path class="draft-dimension" d="M223 307v47m120-47v47M193 67h30m-30 240h30m120-180h20m-20 180h20" />
+              <text class="dim-label" x="283" y="373" text-anchor="middle">4'-0" (48") DEEP</text>
+              <text class="dim-label" x="171" y="187" text-anchor="middle" transform="rotate(-90 171 187)">8'-0" FRONT</text>
+              <text class="dim-label" x="413" y="217" text-anchor="middle" transform="rotate(-90 413 217)">6'-0" BACK</text>
+              <text class="draft-caption" x="283" y="43" text-anchor="middle">6:12 roof pitch</text>
+            </svg>
+            <figcaption>Option A may be mirrored to this wall instead; show one side door only.</figcaption>
+          </figure>
+
+          <figure class="drawing">
+            <h3>Roof Plan · 9' × 6' Roof Envelope</h3>
+            <svg viewBox="0 0 600 380" role="img" aria-label="Scaled roof plan showing a 9 by 6 foot roof over an 8 by 4 foot shed with six inch side and twelve inch front and rear overhangs">
+              <defs>
+                <marker id="roof-arrow" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto-start-reverse">
+                  <path d="M0 0 7 3.5 0 7z" fill="#53616c" />
+                </marker>
+              </defs>
+              <rect x="152" y="61" width="270" height="180" fill="#25292a" stroke="#111" stroke-width="2" />
+              <path d="M242 61v180m90-180v180" stroke="#92999a" stroke-width="1.5" />
+              <rect x="167" y="91" width="240" height="120" fill="none" stroke="#f4f4f2" stroke-width="2" stroke-dasharray="7 5" />
+              <path d="M167 151h240m-120-60v120" stroke="#bcc1c0" stroke-width="1.2" stroke-dasharray="4 4" />
+              <text x="287" y="148" fill="#fff" font-size="16" font-weight="700" text-anchor="middle">8' × 4' SHED</text>
+              <text class="draft-caption" x="287" y="168" fill="#fff" text-anchor="middle">dashed footprint below</text>
+              <text class="draft-caption" x="287" y="82" fill="#fff" text-anchor="middle">FRONT · 12" OVERHANG</text>
+              <text class="draft-caption" x="287" y="231" fill="#fff" text-anchor="middle">REAR · 12" OVERHANG</text>
+              <path class="draft-dimension" d="M152 281h270m27-220v180" marker-start="url(#roof-arrow)" marker-end="url(#roof-arrow)" />
+              <text class="dim-label" x="287" y="301" text-anchor="middle">9'-0" ROOF WIDTH · 6" SIDE OVERHANGS</text>
+              <text class="dim-label" x="469" y="151" text-anchor="middle" transform="rotate(-90 469 151)">6'-0" ROOF DEPTH</text>
+            </svg>
+            <figcaption>Roof extends 6" past each side and 12" beyond the front and rear walls.</figcaption>
           </figure>
         </div>
       </section>
