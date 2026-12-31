@@ -1,0 +1,1210 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A modular 8 by 4 foot shed and chicken coop plan with cut lists, assembly notes, options, and material estimates.">
+    <title>Modular Shed / Chicken Coop — V5</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --page: #f5f5f3;
+        --card: #fff;
+        --ink: #1d2329;
+        --muted: #59636d;
+        --blue: #244b7a;
+        --line: #d9dcdf;
+        --soft-blue: #f2f6fa;
+        --green: #e6f3e7;
+        --green-ink: #285d38;
+        --yellow: #fff2c8;
+        --yellow-ink: #725619;
+        --red: #7d3434;
+        font-family: Arial, Helvetica, sans-serif;
+        color: var(--ink);
+        background: var(--page);
+        font-synthesis: none;
+        text-rendering: optimizeLegibility;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 1rem;
+      }
+
+      body {
+        min-width: 320px;
+        margin: 0;
+        background: var(--page);
+        font-size: 16px;
+        line-height: 1.5;
+      }
+
+      a {
+        color: var(--blue);
+      }
+
+      a:focus-visible,
+      input:focus-visible,
+      summary:focus-visible {
+        outline: 3px solid #d5a33f;
+        outline-offset: 3px;
+      }
+
+      .page {
+        width: min(1580px, calc(100% - 32px));
+        margin: 24px auto 42px;
+      }
+
+      .card {
+        margin-bottom: 20px;
+        padding: 22px 24px;
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        background: var(--card);
+        box-shadow: 0 1px 3px #16202a0b;
+      }
+
+      h1,
+      h2,
+      h3,
+      h4,
+      p {
+        margin-top: 0;
+      }
+
+      h1 {
+        margin-bottom: 12px;
+        font-size: clamp(1.65rem, 3vw, 2.45rem);
+        line-height: 1.18;
+        letter-spacing: -0.035em;
+      }
+
+      h2 {
+        margin-bottom: 14px;
+        padding-bottom: 10px;
+        border-bottom: 1px solid var(--line);
+        font-size: clamp(1.25rem, 2.5vw, 1.8rem);
+        line-height: 1.25;
+      }
+
+      h3 {
+        margin-bottom: 12px;
+        color: var(--blue);
+        font-size: 1.22rem;
+        line-height: 1.3;
+      }
+
+      h4 {
+        margin-bottom: 9px;
+        font-size: 1rem;
+      }
+
+      p:last-child,
+      ul:last-child,
+      ol:last-child {
+        margin-bottom: 0;
+      }
+
+      .top-card {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        gap: 12px 24px;
+        align-items: start;
+      }
+
+      .top-card h1 {
+        grid-column: 1 / -1;
+      }
+
+      .jump-link {
+        align-self: start;
+        margin-top: 5px;
+        font-weight: 750;
+        white-space: nowrap;
+      }
+
+      .specs {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 6px 26px;
+      }
+
+      .specs p {
+        margin: 0;
+      }
+
+      .specs p:last-child {
+        grid-column: 1 / -1;
+      }
+
+      .finished-grid {
+        display: grid;
+        grid-template-columns: 1.25fr 1fr 0.72fr;
+        gap: 14px;
+      }
+
+      .drawing {
+        min-width: 0;
+        padding: 14px;
+        border: 1px solid #e0e2e4;
+        border-radius: 9px;
+        background: #fff;
+      }
+
+      .drawing h3,
+      .drawing h4 {
+        margin-bottom: 10px;
+        color: var(--ink);
+        text-align: center;
+      }
+
+      .drawing h3 {
+        font-size: 1rem;
+      }
+
+      .drawing svg {
+        display: block;
+        width: 100%;
+        height: auto;
+        max-height: 340px;
+      }
+
+      .drawing figcaption {
+        margin-top: 8px;
+        color: var(--muted);
+        font-size: 0.84rem;
+        text-align: center;
+      }
+
+      svg text {
+        font-family: Arial, Helvetica, sans-serif;
+      }
+
+      .building {
+        fill: #fffefa;
+        stroke: #344756;
+        stroke-width: 2;
+      }
+
+      .frame {
+        fill: #e4c69d;
+        stroke: #745a3d;
+        stroke-width: 2;
+      }
+
+      .roof {
+        fill: #202324;
+        stroke: #101515;
+        stroke-width: 2;
+      }
+
+      .window {
+        fill: #dcecf2;
+        stroke: #3d678a;
+        stroke-width: 2;
+      }
+
+      .dimension {
+        fill: none;
+        stroke: #59636d;
+        stroke-width: 1.5;
+      }
+
+      .dim-label {
+        fill: #3d4851;
+        font-size: 12px;
+        font-weight: 700;
+      }
+
+      .step-heading {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 15px;
+      }
+
+      .step-heading h2 {
+        margin: 0;
+        padding: 0;
+        border: 0;
+      }
+
+      .badge {
+        display: inline-block;
+        padding: 3px 10px;
+        border: 1px solid #8eaa8e;
+        border-radius: 6px;
+        background: var(--green);
+        color: var(--green-ink);
+        font-size: 0.77rem;
+        font-weight: 800;
+        letter-spacing: 0.045em;
+        text-transform: uppercase;
+      }
+
+      .badge.yellow {
+        border-color: #c5aa5c;
+        background: var(--yellow);
+        color: var(--yellow-ink);
+      }
+
+      .badge.add-on {
+        border-color: #d2b45e;
+        background: #fff3cc;
+        color: #70541a;
+      }
+
+      .step-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 2fr) minmax(240px, 0.8fr);
+        gap: 14px;
+        align-items: start;
+      }
+
+      .step-grid .drawing {
+        padding: 18px;
+      }
+
+      .drawing-row {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+      }
+
+      .small-drawing {
+        padding: 12px;
+        border: 1px solid #e2e4e6;
+        border-radius: 8px;
+        background: #fff;
+      }
+
+      .small-drawing h4 {
+        text-align: center;
+      }
+
+      .small-drawing svg {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+
+      .materials-box {
+        padding: 16px;
+        border: 1px solid #e0e2e4;
+        border-radius: 9px;
+        background: #fff;
+      }
+
+      .materials-box h3 {
+        margin-bottom: 12px;
+        color: var(--ink);
+        font-size: 1.08rem;
+      }
+
+      .materials-box ul {
+        margin: 0;
+        padding-left: 20px;
+      }
+
+      .materials-box li + li {
+        margin-top: 9px;
+      }
+
+      .weight-box {
+        margin-top: 14px;
+        padding: 13px;
+        border: 1px solid #e2e4e6;
+        border-radius: 8px;
+        background: #fafafa;
+      }
+
+      .weight-box p {
+        margin: 0;
+      }
+
+      .weight-box p + p {
+        margin-top: 6px;
+      }
+
+      .instructions {
+        margin: 16px 0 0;
+        padding-left: 24px;
+      }
+
+      .instructions li + li {
+        margin-top: 9px;
+      }
+
+      .overview-line {
+        margin: 14px 0;
+        padding-left: 15px;
+        border-left: 4px solid #315c91;
+      }
+
+      .wall-section {
+        margin-top: 16px;
+        padding: 16px;
+        border: 1px solid #e0e2e4;
+        border-radius: 9px;
+      }
+
+      .wall-section h3 {
+        margin-bottom: 12px;
+      }
+
+      .wall-layout {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        gap: 16px;
+        align-items: start;
+      }
+
+      .cut-table,
+      .price-table {
+        width: 100%;
+        border-collapse: collapse;
+      }
+
+      .cut-table {
+        margin-top: 14px;
+        font-size: 0.91rem;
+      }
+
+      .cut-table th,
+      .cut-table td,
+      .price-table th,
+      .price-table td {
+        padding: 9px 10px;
+        border-bottom: 1px solid #e1e3e5;
+        text-align: left;
+        vertical-align: top;
+      }
+
+      .cut-table th,
+      .price-table th {
+        background: var(--soft-blue);
+        font-weight: 800;
+      }
+
+      .cut-table tr:last-child td,
+      .price-table tr:last-child td {
+        border-bottom: 0;
+      }
+
+      .blue-note {
+        margin: 12px 0 0;
+        color: var(--blue);
+        font-size: 0.89rem;
+        font-weight: 700;
+      }
+
+      .assembly-box {
+        margin-top: 16px;
+        padding: 17px;
+        border: 1px solid #e0e2e4;
+        border-radius: 9px;
+        background: #fff;
+      }
+
+      .assembly-box h3 {
+        margin-bottom: 8px;
+      }
+
+      .assembly-box ol {
+        margin-bottom: 0;
+        padding-left: 24px;
+      }
+
+      .assembly-box li + li {
+        margin-top: 8px;
+      }
+
+      .option-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+      }
+
+      .option {
+        padding: 18px;
+        border: 1px solid #e0e2e4;
+        border-radius: 9px;
+      }
+
+      .option .step-heading {
+        justify-content: space-between;
+      }
+
+      .option .step-heading h3 {
+        margin: 0;
+        color: var(--ink);
+      }
+
+      .option .price {
+        color: var(--blue);
+        font-size: 1.08rem;
+        font-weight: 800;
+        white-space: nowrap;
+      }
+
+      .option ul {
+        padding-left: 21px;
+      }
+
+      .option li + li {
+        margin-top: 8px;
+      }
+
+      .toggle-label {
+        display: flex;
+        align-items: flex-start;
+        gap: 9px;
+        margin-top: 12px;
+        padding-top: 12px;
+        border-top: 1px solid var(--line);
+        font-weight: 750;
+      }
+
+      .toggle-label input {
+        width: 18px;
+        height: 18px;
+        flex: 0 0 auto;
+        margin: 3px 0 0;
+        accent-color: var(--blue);
+      }
+
+      .table-wrap {
+        overflow-x: auto;
+      }
+
+      .price-table {
+        min-width: 900px;
+        font-size: 0.9rem;
+      }
+
+      .price-table th {
+        color: var(--blue);
+      }
+
+      .price-table td.numeric,
+      .price-table th.numeric {
+        text-align: right;
+        white-space: nowrap;
+      }
+
+      .price-table tfoot td {
+        border-top: 2px solid #b9c1c8;
+        border-bottom: 0;
+        font-weight: 800;
+      }
+
+      .price-total {
+        color: var(--blue);
+      }
+
+      .grand-total {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        margin-top: 14px;
+        padding: 14px 17px;
+        border: 1px solid #d8dfe5;
+        border-radius: 8px;
+        background: #f3f7fa;
+        font-weight: 800;
+      }
+
+      .grand-total output {
+        color: var(--blue);
+        font-size: 1.4rem;
+        white-space: nowrap;
+      }
+
+      .transport {
+        margin-top: 14px;
+        padding: 14px 16px;
+        border-left: 5px solid var(--blue);
+        border-radius: 4px 8px 8px 4px;
+        background: #f7f9fb;
+      }
+
+      .transport p {
+        margin: 0;
+      }
+
+      .warning {
+        margin-top: 16px;
+        padding: 14px 16px;
+        border: 1px solid #dfcfaa;
+        border-radius: 8px;
+        background: #fff9e9;
+      }
+
+      .warning p {
+        margin: 0;
+      }
+
+      details.photos {
+        margin-top: 20px;
+      }
+
+      details.photos > summary {
+        color: var(--blue);
+        cursor: pointer;
+        font-weight: 800;
+      }
+
+      .photo-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 12px;
+        margin-top: 14px;
+      }
+
+      .photo-grid figure {
+        margin: 0;
+        overflow: hidden;
+        border: 1px solid var(--line);
+        border-radius: 7px;
+        background: #f7f7f5;
+      }
+
+      .photo-grid a {
+        display: block;
+      }
+
+      .photo-grid img {
+        display: block;
+        width: 100%;
+        height: 220px;
+        object-fit: contain;
+      }
+
+      .photo-grid figcaption {
+        padding: 8px 10px;
+        border-top: 1px solid var(--line);
+        font-size: 0.82rem;
+      }
+
+      .footer {
+        color: var(--muted);
+        font-size: 0.84rem;
+        text-align: center;
+      }
+
+      @media (max-width: 900px) {
+        .finished-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .finished-grid .drawing:first-child {
+          grid-column: 1 / -1;
+        }
+
+        .step-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .photo-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      @media (max-width: 620px) {
+        .page {
+          width: min(100% - 20px, 1580px);
+          margin-top: 10px;
+        }
+
+        .card {
+          padding: 16px;
+          margin-bottom: 12px;
+        }
+
+        .top-card {
+          display: block;
+        }
+
+        .jump-link {
+          display: inline-block;
+          margin: 0 0 12px;
+        }
+
+        .specs,
+        .finished-grid,
+        .drawing-row,
+        .wall-layout,
+        .option-grid,
+        .photo-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .finished-grid .drawing:first-child {
+          grid-column: auto;
+        }
+
+        .grand-total {
+          align-items: flex-start;
+          flex-direction: column;
+        }
+
+        .photo-grid img {
+          height: 260px;
+        }
+      }
+
+      @media print {
+        body,
+        :root {
+          background: #fff;
+        }
+
+        .page {
+          width: 100%;
+          margin: 0;
+        }
+
+        .card {
+          break-inside: avoid;
+          box-shadow: none;
+        }
+
+        .toggle-label,
+        .jump-link,
+        details.photos > summary {
+          display: none;
+        }
+
+        details.photos:not([open]) .photo-grid {
+          display: grid;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <header class="card top-card" id="top">
+        <h1>Modular Shed / Chicken Coop — 8' Wide × 4' Deep Knock-Down Box (V5)</h1>
+        <div class="specs">
+          <p><strong>Footprint:</strong> 8' wide × 4' deep</p>
+          <p><strong>Metal:</strong> Menards Pro-Rib® 36" (White walls / Midnight Black roof, 29 ga)</p>
+          <p><strong>Lumber:</strong> Pressure-treated floor only; untreated SPF 2×4s for walls &amp; roof</p>
+          <p><strong>Fasteners:</strong> 12× 3/8" × 3½" hex bolts + EPDM sealing washers (floor rim); 22× 3/8" × 3½" carriage bolts (seams/roof)</p>
+          <p><strong>Roof:</strong> Single pitch, 8' front → 6' back (6:12 pitch)</p>
+        </div>
+        <a class="jump-link" href="#materials">↓ Total Materials List</a>
+      </header>
+
+      <section class="card" aria-labelledby="finished-title">
+        <h2 id="finished-title">Finished Look — Overall Sketches (Base Box + Option A Door + Option B Sidelights)</h2>
+        <div class="finished-grid">
+          <figure class="drawing">
+            <h3>3/4 Perspective View (All Options)</h3>
+            <svg viewBox="0 0 600 340" role="img" aria-labelledby="perspective-title perspective-desc">
+              <title id="perspective-title">Perspective sketch of the finished shed</title>
+              <desc id="perspective-desc">A white ribbed shed with two clear panels high on the front wall and a full-size Z-braced door on the 4-foot side wall.</desc>
+              <defs>
+                <pattern id="wall-ribs" width="12" height="12" patternUnits="userSpaceOnUse">
+                  <path d="M3 0v12M9 0v12" stroke="#d3d9d8" stroke-width="1" />
+                </pattern>
+              </defs>
+              <path class="roof" d="M70 95 370 95 493 48 195 48Z" />
+              <path class="building" d="M83 106 370 106 370 285 83 285Z" />
+              <path d="M83 106 370 106 370 285 83 285Z" fill="url(#wall-ribs)" />
+              <path class="building" d="m370 106 106-41v178l-106 42Z" />
+              <path d="m370 106 106-41v178l-106 42Z" fill="url(#wall-ribs)" />
+              <path class="window" d="M110 113h104v67H110zM214 113h104v67H214z" />
+              <path d="M214 113v67" stroke="#527b9a" stroke-width="2" />
+              <path d="m382 280 80-31V126l-80 31Z" fill="#fff" stroke="#42515c" stroke-width="3" />
+              <path d="m389 273 66-26V133l-66 26Z" fill="#f3f4f1" stroke="#73818b" stroke-width="2" />
+              <path d="m450 242-58-79" fill="none" stroke="#9d805e" stroke-width="5" />
+              <path d="m450 157 10-4v7l-10 4zm0 39 10-4v7l-10 4zm0 39 10-4v7l-10 4z" fill="#384550" />
+              <path d="m390 197 8-3v15l-8 3z" fill="#384550" />
+              <circle cx="394" cy="204" r="2" fill="#b6a58e" />
+              <path d="M83 285h287m0 0 106-42" fill="none" stroke="#42515c" stroke-width="5" />
+              <path d="M102 285v15m239-15v15m49-20v15m72-44v15" stroke="#57646b" stroke-width="9" />
+              <path class="dimension" d="M83 316h287m-287-5v10m287-10v10" />
+              <text class="dim-label" x="226" y="334" text-anchor="middle">8'-0" (96")</text>
+              <text class="dim-label" x="525" y="180" transform="rotate(-21 525 180)">4'-0" (48")</text>
+            </svg>
+            <figcaption>White Pro-Rib® walls · Midnight Black roof · Two clear panels high on the front wall · 36" × 68" side door</figcaption>
+          </figure>
+
+          <figure class="drawing">
+            <h3>Front Elevation (8' Wide)</h3>
+            <svg viewBox="0 0 420 340" role="img" aria-label="Front elevation with two clear sidelights and nine-foot-wide roof">
+              <path class="roof" d="M49 49h322v24H49z" />
+              <path class="building" d="M65 74h290v218H65z" />
+              <path d="M65 74h290v218H65z" fill="url(#wall-ribs)" />
+              <path class="window" d="M98 83h105v81H98zM217 83h105v81H217z" />
+              <path d="M210 83v81" stroke="#416789" stroke-width="2" />
+              <path class="dimension" d="M65 312h290m-290-6v12m290-12v12" />
+              <text class="dim-label" x="210" y="331" text-anchor="middle">8'-0" Wide × 8'-0" Tall</text>
+              <text class="dim-label" x="210" y="35" text-anchor="middle">9'-0" Black Roof (6" overhangs)</text>
+              <path d="M81 292v12m96-12v12m96-12v12m66-12v12" stroke="#59636d" stroke-width="10" />
+            </svg>
+            <figcaption>Optional pair of adjacent 36" × 3' clear panels, positioned high under the front eave.</figcaption>
+          </figure>
+
+          <figure class="drawing">
+            <h3>Side Elevation (4' Deep)</h3>
+            <svg viewBox="0 0 300 340" role="img" aria-label="Side elevation showing the single pitch roof and optional side door">
+              <path class="roof" d="m39 60 224 80-8 22L31 82Z" />
+              <path class="building" d="M48 83 238 150v142H48Z" />
+              <path d="M48 83 238 150v142H48Z" fill="url(#wall-ribs)" />
+              <path d="M80 292V151h140v141Z" fill="#fff" stroke="#42515c" stroke-width="3" />
+              <path d="M87 285V158h126v127Z" fill="#f3f4f1" stroke="#73818b" stroke-width="2" />
+              <path d="m207 278-112-112" fill="none" stroke="#9d805e" stroke-width="5" />
+              <path d="M202 171h10v15h-10m0 43h10v15h-10m0 30h10v15h-10" fill="#384550" />
+              <path d="M205 175h4v8h-4m0 43h4v8h-4m0 30h4v8h-4" fill="#b6a58e" />
+              <path d="M88 211h10v4H88" fill="#384550" />
+              <text x="149" y="226" fill="#315c91" font-size="11" font-weight="700" text-anchor="middle">36" × 68" Door</text>
+              <text class="dim-label" x="24" y="201" transform="rotate(-90 24 201)">8'-0" Front</text>
+              <text class="dim-label" x="263" y="215" transform="rotate(-90 263 215)">6'-0" Back</text>
+              <text class="dim-label" x="145" y="322" text-anchor="middle">4'-0" Deep (6:12 Pitch)</text>
+              <path d="M62 292v12m151-12v12" stroke="#59636d" stroke-width="10" />
+            </svg>
+            <figcaption>Roof slopes down from the 8' front to the 6' back.</figcaption>
+          </figure>
+
+          <figure class="drawing">
+            <h3>Top / Roof Plan View</h3>
+            <svg viewBox="0 0 320 210" role="img" aria-label="Roof plan with two 4 by 6 foot cassettes">
+              <rect x="52" y="33" width="216" height="144" fill="#25292a" stroke="#111" stroke-width="2" />
+              <rect x="68" y="47" width="184" height="116" fill="none" stroke="#f4f4f2" stroke-width="2" stroke-dasharray="6 5" />
+              <path d="M160 33v144M124 47v116M196 47v116" stroke="#767b7d" stroke-width="2" />
+              <text x="160" y="96" fill="#fff" font-size="15" font-weight="700" text-anchor="middle">8' × 4' Box</text>
+              <text x="160" y="116" fill="#fff" font-size="12" text-anchor="middle">(dashed underneath)</text>
+              <text class="dim-label" x="160" y="196" text-anchor="middle">Two 4' × 6' cassettes · 9' × 6' metal</text>
+            </svg>
+            <figcaption>Metal overhangs 6" on each side.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="card" aria-labelledby="floor-title">
+        <div class="step-heading">
+          <h2 id="floor-title">Step 1: One-Piece 8' × 4' Floor Frame</h2>
+          <span class="badge">Treated Lumber</span>
+        </div>
+        <div class="step-grid">
+          <div class="drawing">
+            <div class="drawing-row">
+              <div class="small-drawing">
+                <h4>Top View — 8' × 4' Treated 2×4 Frame (24" OC)</h4>
+                <svg viewBox="0 0 440 210" role="img" aria-label="Floor frame with five joists at 24 inches on center">
+                  <rect x="75" y="40" width="290" height="112" fill="#e6f0df" stroke="#4e714e" stroke-width="7" />
+                  <path d="M133 43v106m58-106v106m58-106v106m58-106v106" stroke="#81a47e" stroke-width="8" />
+                  <path class="dimension" d="M75 23h290m-290-5v10m290-10v10" />
+                  <text class="dim-label" x="220" y="16" text-anchor="middle">96" (8'-0" Wide)</text>
+                  <text class="dim-label" x="220" y="180" text-anchor="middle">24" OC</text>
+                  <text class="dim-label" x="44" y="100" text-anchor="middle" transform="rotate(-90 44 100)">48" (4'-0")</text>
+                </svg>
+              </div>
+              <div class="small-drawing">
+                <h4>Single Uncut 4' × 8' Treated Plywood Sheet</h4>
+                <svg viewBox="0 0 440 210" role="img" aria-label="One full sheet of treated plywood covers the floor">
+                  <rect x="66" y="40" width="308" height="112" fill="#e2efd9" stroke="#66845e" stroke-width="3" />
+                  <text x="220" y="94" fill="#40583a" font-size="17" font-weight="700" text-anchor="middle">1 Full 4' × 8' Sheet</text>
+                  <text x="220" y="121" fill="#40583a" font-size="13" text-anchor="middle">3/4" Treated Plywood — zero cuts</text>
+                  <text x="220" y="180" fill="#59636d" font-size="13" text-anchor="middle">Entire floor fits flat in a pickup bed</text>
+                </svg>
+              </div>
+            </div>
+          </div>
+          <aside class="materials-box">
+            <h3>Step 1 Materials</h3>
+            <ul>
+              <li>Treated 2×4 × 8' — <strong>5</strong></li>
+              <li>3/4" treated plywood (4' × 8') — <strong>1 sheet</strong></li>
+              <li>3" exterior deck screws — <strong>1 lb</strong></li>
+              <li>Concrete deck blocks (optional) — <strong>4–6</strong></li>
+            </ul>
+            <div class="weight-box">
+              <p><strong>Estimated piece weight:</strong></p>
+              <p>4' × 8' floor: ~140 lbs (two-person lift)</p>
+              <p>~65 lbs frame only, without plywood</p>
+            </div>
+          </aside>
+        </div>
+        <ul class="instructions">
+          <li>Cut two <strong>96"</strong> rim joists and five <strong>45"</strong> joists from pressure-treated 2×4×8's; screw together at <strong>24" OC</strong>.</li>
+          <li>Screw down one uncut <strong>4' × 8'</strong> sheet of 3/4" treated plywood flush with the rim edges (omit plywood if building an open-ground chicken coop).</li>
+          <li>Because the floor is 4' × 8', it needs no split seam — it fits flat in a pickup bed as a single module.</li>
+        </ul>
+      </section>
+
+      <section class="card" aria-labelledby="walls-title">
+        <div class="step-heading">
+          <h2 id="walls-title">Step 2: Six 4'-Wide Bolt-On Wall Panels (Stud Tails Over Floor Rim)</h2>
+          <span class="badge yellow">Untreated SPF</span>
+        </div>
+        <div class="overview-line">
+          <strong>Overview:</strong> Build 6 flat panels (2 front, 2 back, 2 sloped sides) using untreated SPF 2×4s and white Pro-Rib® steel. Outer studs on every panel drop 3½" below the bottom plate to lap-bolt onto the treated floor rim.
+        </div>
+
+        <section class="wall-section" aria-labelledby="front-wall-title">
+          <h3 id="front-wall-title">Step 2A: Front Wall — Build 2 Identical 4' × 8' Panels (8' Wide Total)</h3>
+          <div class="wall-layout">
+            <div class="drawing">
+              <div class="drawing-row">
+                <div class="small-drawing">
+                  <h4>Single Front Panel Frame (48" W × 96" H)</h4>
+                  <svg viewBox="0 0 340 240" role="img" aria-label="Front panel wood frame with outer and center studs and two rows of girts">
+                    <rect class="frame" x="93" y="25" width="18" height="190" />
+                    <rect class="frame" x="229" y="25" width="18" height="190" />
+                    <rect class="frame" x="111" y="25" width="118" height="18" />
+                    <rect class="frame" x="111" y="197" width="118" height="18" />
+                    <rect class="frame" x="162" y="43" width="16" height="154" />
+                    <rect class="frame" x="111" y="83" width="118" height="14" />
+                    <rect class="frame" x="111" y="143" width="118" height="14" />
+                    <circle cx="102" cy="210" r="5" fill="#923d35" />
+                    <circle cx="238" cy="210" r="5" fill="#923d35" />
+                    <text class="dim-label" x="170" y="231" text-anchor="middle">48" wide · 96" outer studs</text>
+                  </svg>
+                </div>
+                <div class="small-drawing">
+                  <h4>White Pro-Rib® Cladding (Both Panels = 96" W)</h4>
+                  <svg viewBox="0 0 340 240" role="img" aria-label="Three metal sheets cover the two front panels">
+                    <rect x="51" y="25" width="80" height="190" fill="#fafafa" stroke="#365d80" stroke-width="2" />
+                    <rect x="131" y="25" width="80" height="190" fill="#fafafa" stroke="#365d80" stroke-width="2" />
+                    <rect x="211" y="25" width="54" height="190" fill="#fafafa" stroke="#365d80" stroke-width="2" stroke-dasharray="6 4" />
+                    <text class="dim-label" x="91" y="119" text-anchor="middle">36" × 8'</text>
+                    <text class="dim-label" x="171" y="119" text-anchor="middle">36" × 8'</text>
+                    <text class="dim-label" x="238" y="119" text-anchor="middle">24" × 8'</text>
+                    <text class="dim-label" x="170" y="233" text-anchor="middle">3 sheets · trim third to 24"</text>
+                  </svg>
+                </div>
+              </div>
+            </div>
+            <aside class="materials-box">
+              <h3>Step 2 Materials</h3>
+              <ul>
+                <li>Untreated SPF 2×4 × 8' — <strong>30</strong></li>
+                <li>Pro-Rib® 36" × 8' — <strong>6</strong> (3 front, 3 sides)</li>
+                <li>Pro-Rib® 36" × 12' — <strong>2</strong> (cut for 6' back)</li>
+                <li>3/8" × 3½" hex bolts (floor rim) — <strong>12</strong></li>
+                <li>3/8" bonded sealing washers — <strong>12</strong></li>
+                <li>3/8" × 3½" carriage bolts (wall seams) — <strong>12</strong></li>
+                <li>1½" metal siding screws — <strong>~120</strong></li>
+                <li>3" construction screws — <strong>1 lb</strong></li>
+              </ul>
+              <div class="weight-box">
+                <p><strong>Estimated panel weight (each):</strong></p>
+                <p>Front 4' × 8' (×2): ~68 lbs</p>
+                <p>Back 4' × 6' (×2): ~55 lbs</p>
+                <p>Side 4' sloped (×2): ~60 lbs</p>
+              </div>
+            </aside>
+          </div>
+          <table class="cut-table">
+            <thead>
+              <tr><th>Piece (per front panel — make ×2)</th><th>Qty / panel</th><th>Cut length</th><th>Notes</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Outer end studs (with 3½" tail)</td><td>2</td><td>96"</td><td>Full 8' 2×4; pre-drill 3/8" hole 1¾" from bottom</td></tr>
+              <tr><td>Top &amp; bottom plates</td><td>2</td><td>45"</td><td>Fit between outer studs</td></tr>
+              <tr><td>Center stud (24" OC)</td><td>1</td><td>89½"</td><td>Fits between top and bottom plates</td></tr>
+              <tr><td>Horizontal girt blocks</td><td>4</td><td>21¾"</td><td>Two rows at 32" and 64" above bottom plate</td></tr>
+              <tr><td>White Pro-Rib® steel (both panels)</td><td>3 sheets</td><td>36" × 96"</td><td>No length cut; trim third sheet width to 24"</td></tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section class="wall-section" aria-labelledby="back-wall-title">
+          <h3 id="back-wall-title">Step 2B: Back Wall — Build 2 Identical 4' × 6' Panels (8' Wide Total)</h3>
+          <div class="wall-layout">
+            <div class="drawing">
+              <div class="drawing-row">
+                <div class="small-drawing">
+                  <h4>Single Back Panel Frame (48" W × 72" H)</h4>
+                  <svg viewBox="0 0 340 240" role="img" aria-label="Back panel wood frame with one row of horizontal girts">
+                    <rect class="frame" x="93" y="45" width="18" height="170" />
+                    <rect class="frame" x="229" y="45" width="18" height="170" />
+                    <rect class="frame" x="111" y="45" width="118" height="18" />
+                    <rect class="frame" x="111" y="197" width="118" height="18" />
+                    <rect class="frame" x="162" y="63" width="16" height="134" />
+                    <rect class="frame" x="111" y="125" width="118" height="14" />
+                    <circle cx="102" cy="210" r="5" fill="#923d35" />
+                    <circle cx="238" cy="210" r="5" fill="#923d35" />
+                    <text class="dim-label" x="170" y="231" text-anchor="middle">48" wide · 72" outer studs</text>
+                  </svg>
+                </div>
+                <div class="small-drawing">
+                  <h4>Cut Two 36" × 12' Sheets in Half</h4>
+                  <svg viewBox="0 0 340 240" role="img" aria-label="Two twelve-foot sheets make four six-foot pieces with one spare">
+                    <rect x="42" y="27" width="70" height="172" fill="#fafafa" stroke="#365d80" stroke-width="2" />
+                    <rect x="112" y="27" width="70" height="172" fill="#fafafa" stroke="#365d80" stroke-width="2" />
+                    <rect x="182" y="27" width="70" height="172" fill="#fafafa" stroke="#365d80" stroke-width="2" />
+                    <rect x="252" y="27" width="42" height="172" fill="#fafafa" stroke="#365d80" stroke-width="2" stroke-dasharray="5 4" />
+                    <text class="dim-label" x="77" y="117" text-anchor="middle">36" × 6'</text>
+                    <text class="dim-label" x="147" y="117" text-anchor="middle">36" × 6'</text>
+                    <text class="dim-label" x="217" y="117" text-anchor="middle">36" × 6'</text>
+                    <text class="dim-label" x="270" y="117" text-anchor="middle">24" × 6'</text>
+                    <text class="dim-label" x="170" y="225" text-anchor="middle">One spare 36" × 6' piece</text>
+                  </svg>
+                </div>
+              </div>
+            </div>
+            <div class="materials-box">
+              <h3>Back Panel Cut List</h3>
+              <ul>
+                <li>Outer end studs with 3½" tails — two at 72" per panel.</li>
+                <li>Top and bottom plates — two at 45" per panel.</li>
+                <li>Center stud — one at 65½" per panel.</li>
+                <li>Horizontal girt blocks — two at 21¾" per panel, one row at 36".</li>
+                <li>White metal: two 36" × 12' sheets cut in half; trim the third 6' piece to 24" wide.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="wall-section" aria-labelledby="side-wall-title">
+          <h3 id="side-wall-title">Step 2C: Left &amp; Right Side Walls — Build 2 Mirror-Image Sloped Panels (41" Wide)</h3>
+          <div class="wall-layout">
+            <div class="drawing-row">
+              <div class="small-drawing">
+                <h4>Sloped Side Frame (Tucks Between Front / Back)</h4>
+                <svg viewBox="0 0 300 260" role="img" aria-label="Sloped wall frame from 96 inches high at front to 72 inches at back">
+                  <path class="frame" d="M62 35h18v184H62zM219 89h18v130h-18zM80 35l139 54v15L80 50zM80 201h139v18H80zM143 67h15v134h-15zM80 112h139v14H80z" />
+                  <circle cx="71" cy="214" r="5" fill="#923d35" />
+                  <circle cx="228" cy="214" r="5" fill="#923d35" />
+                  <text class="dim-label" x="151" y="244" text-anchor="middle">41" wide · 6:12 pitch</text>
+                  <text class="dim-label" x="42" y="130" transform="rotate(-90 42 130)">96" Front</text>
+                  <text class="dim-label" x="257" y="165" transform="rotate(-90 257 165)">72" Back</text>
+                </svg>
+              </div>
+              <div class="small-drawing">
+                <h4>Side Metal Cut (Snap Line 8' → 6')</h4>
+                <svg viewBox="0 0 300 260" role="img" aria-label="Metal siding is trimmed to match the roof slope">
+                  <path d="M72 40h160v170H72z" fill="#fbfbfa" stroke="#365d80" stroke-width="2" />
+                  <path d="m72 40 160 55" stroke="#7d3434" stroke-width="3" stroke-dasharray="7 5" />
+                  <path d="m72 50 148 51v109H72z" fill="#f2f5f3" stroke="#365d80" stroke-width="2" />
+                  <text class="dim-label" x="151" y="135" text-anchor="middle">Full 36" sheet</text>
+                  <text class="dim-label" x="151" y="229" text-anchor="middle">Trim top to roof slope</text>
+                </svg>
+              </div>
+            </div>
+            <div class="materials-box">
+              <h3>Side Panel Cut List</h3>
+              <ul>
+                <li>Tall front outer stud with 3½" tail — 96".</li>
+                <li>Short back outer stud with 3½" tail — 72".</li>
+                <li>Center stud — 77½".</li>
+                <li>Bottom plate — 38"; sloped top plate — 42½".</li>
+                <li>Two horizontal girt blocks per side — 18¼".</li>
+                <li>White metal: three 8' sheets cut to fit both side panels and saved door stock.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="assembly-box" aria-labelledby="wall-assembly-title">
+          <h3 id="wall-assembly-title">Step 2D: Stand &amp; Bolt All 6 Panels to the Floor</h3>
+          <ol>
+            <li><strong>Set the front panels:</strong> Lift both 4' × 8' front panels onto the treated floor rim and bolt their 3½" stud tails through the rim.</li>
+            <li><strong>Set the back panels:</strong> Repeat with both 4' × 6' back panels.</li>
+            <li><strong>Drop in side panels:</strong> Slide the left and right 41" side panels between the front and back walls; bolt their stud tails to the side floor rims.</li>
+            <li><strong>Lock the seams:</strong> Bolt the mating end studs together at the two center seams and four corners using 3/8" × 3½" carriage bolts. The source material summary lists 12 bolts for wall seams.</li>
+          </ol>
+        </section>
+      </section>
+
+      <section class="card" aria-labelledby="roof-title">
+        <div class="step-heading">
+          <h2 id="roof-title">Step 3: Two 4' × 6' Bolt-On Roof Cassettes</h2>
+          <span class="badge yellow">Untreated SPF</span>
+        </div>
+        <div class="step-grid">
+          <div class="drawing">
+            <div class="drawing-row">
+              <div class="small-drawing">
+                <h4>Side Cross-Section — Roof Bolted to Wall</h4>
+                <svg viewBox="0 0 380 230" role="img" aria-label="Roof cassette and drop cleat bolted to a wall">
+                  <path class="roof" d="m35 45 300 110-8 18L27 63z" />
+                  <path class="frame" d="M88 64h25v140H88zM113 172h190v26H113z" />
+                  <rect x="145" y="90" width="16" height="78" fill="#caa36e" stroke="#745a3d" stroke-width="2" />
+                  <path d="M61 74h80" stroke="#923d35" stroke-width="7" />
+                  <circle cx="116" cy="74" r="7" fill="#923d35" />
+                  <text x="202" y="48" fill="#7d3434" font-size="13" font-weight="700">Bolt cleat</text>
+                  <text class="dim-label" x="190" y="221" text-anchor="middle">6:12 pitch · 8' front → 6' back</text>
+                </svg>
+              </div>
+              <div class="small-drawing">
+                <h4>Two 4' × 6' Roof Cassettes (9' × 6' Metal)</h4>
+                <svg viewBox="0 0 380 230" role="img" aria-label="Roof plan with two cassettes, three rafters each, and three metal sheets">
+                  <rect x="48" y="35" width="284" height="145" fill="#25292a" stroke="#111" stroke-width="2" />
+                  <path d="M190 35v145M96 35v145M143 35v145M237 35v145M284 35v145" stroke="#a9aca9" stroke-width="3" />
+                  <path d="M190 35v145" stroke="#f4f4f2" stroke-width="2" stroke-dasharray="6 5" />
+                  <text class="dim-label" x="190" y="206" text-anchor="middle">Three 36" × 6' panels · 6" side overhangs</text>
+                  <text x="116" y="111" fill="#fff" font-size="13" font-weight="700" text-anchor="middle">Cassette 1</text>
+                  <text x="263" y="111" fill="#fff" font-size="13" font-weight="700" text-anchor="middle">Cassette 2</text>
+                </svg>
+              </div>
+            </div>
+          </div>
+          <aside class="materials-box">
+            <h3>Step 3 Materials</h3>
+            <ul>
+              <li>Untreated SPF 2×4 × 8' — <strong>10</strong> (rafters, purlins, cleats)</li>
+              <li>Midnight Black Pro-Rib® 36" × 12' — <strong>2</strong> (cut to 6')</li>
+              <li>3/8" × 3½" carriage bolts — <strong>10</strong> (two cassette seam bolts + eight cleat bolts)</li>
+              <li>1½" black metal roofing screws — <strong>1 box</strong></li>
+            </ul>
+            <div class="weight-box">
+              <p><strong>Estimated roof weight:</strong></p>
+              <p>Two 4' × 6' cassettes: ~60 lbs each</p>
+              <p>Two-person lift overhead</p>
+            </div>
+          </aside>
+        </div>
+        <ul class="instructions">
+          <li>Build two 4' × 6' roof cassettes: three <strong>72"</strong> rafters at 24" OC plus three <strong>48"</strong> purlins per cassette.</li>
+          <li>Cut two 36" × 12' Pro-Rib® sheets in half to get three 36" × 6' roof panels (9' total coverage — 6" side overhang each side, about 1' front and back overhang).</li>
+          <li>Bolt the two cassettes together at the center rafters (2 bolts), then bolt the 2×4 drop cleats through the front (8') and back (6') wall top plates (8 bolts).</li>
+        </ul>
+      </section>
+
+      <section class="card" aria-labelledby="options-title">
+        <h2 id="options-title">Optional Add-On Modules</h2>
+        <div class="option-grid">
+          <article class="option">
+            <div class="step-heading">
+              <div>
+                <h3>Option A: 36" Side Door in Either 4' Wall (Zero Extra Metal)</h3>
+                <span class="badge add-on">Add-On Module</span>
+              </div>
+              <span class="price">+$42.56</span>
+            </div>
+            <ul>
+              <li>Build a 36" × 68" Z-braced door frame; the diagonal runs from bottom hinge to top latch to resist sag.</li>
+              <li>Reuse the wall metal: cut one side-wall 36" × 8' Pro-Rib® sheet at 68"; the lower piece skins the door and the upper piece fills the angled header.</li>
+              <li>Hang with three galvanized T-hinges; add a gate latch or hasp and a pull handle.</li>
+              <li>Estimated door weight: about 38 lbs.</li>
+            </ul>
+            <label class="toggle-label">
+              <input class="option-toggle" type="checkbox" data-cost="42.56">
+              <span>Include Option A in the estimate</span>
+            </label>
+          </article>
+          <article class="option">
+            <div class="step-heading">
+              <div>
+                <h3>Option B: Clear Polycarbonate Front-Wall Sidelights (1 or 2 Panels)</h3>
+                <span class="badge add-on">Add-On Module</span>
+              </div>
+              <span class="price">+$29.98</span>
+            </div>
+            <ul>
+              <li>Install one or two 36" × 3' clear Pro-Sky™ polycarbonate panels high on the front wall, with their top edges just below the eave and their bottoms at the upper girt.</li>
+              <li>The profile nests with the white Pro-Rib® wall steel, avoiding separate window framing.</li>
+              <li>Lap the white steel over the clear panel at the horizontal girt; pre-drill screw holes slightly oversized and snug the rubber washers without crushing them.</li>
+              <li>Photo estimate: $14.99 per clear panel.</li>
+            </ul>
+            <label class="toggle-label">
+              <input class="option-toggle" type="checkbox" data-cost="29.98">
+              <span>Include Option B in the estimate</span>
+            </label>
+          </article>
+        </div>
+      </section>
+
+      <section class="card" id="materials" aria-labelledby="materials-title">
+        <h2 id="materials-title">Total Materials &amp; Menards® Price Estimate (8' × 4' Knock-Down Box)</h2>
+        <div class="table-wrap">
+          <table class="price-table">
+            <thead>
+              <tr>
+                <th>Category</th>
+                <th>Item (Menards® link in original plan)</th>
+                <th>Used in</th>
+                <th class="numeric">Qty</th>
+                <th class="numeric">Unit</th>
+                <th class="numeric">Subtotal</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Treated lumber</td><td>AC2® 2×4 × 8' ground-contact treated</td><td>Step 1 — floor</td><td class="numeric">5</td><td class="numeric">$7.59</td><td class="numeric">$37.95</td></tr>
+              <tr><td>Treated lumber</td><td>AC2® 3/4" × 4' × 8' treated plywood</td><td>Step 1 — floor (optional for coop)</td><td class="numeric">1</td><td class="numeric">$65.78</td><td class="numeric">$65.78</td></tr>
+              <tr><td>Untreated lumber</td><td>2×4 × 8' premium framing lumber</td><td>Step 2 (30) + Step 3 (10)</td><td class="numeric">40</td><td class="numeric">$4.48</td><td class="numeric">$179.20</td></tr>
+              <tr><td>White steel</td><td>36" × 8' White Pro-Rib® steel panel</td><td>Step 2 — front (3) + sides (3)</td><td class="numeric">6</td><td class="numeric">$32.25</td><td class="numeric">$193.50</td></tr>
+              <tr><td>White steel</td><td>36" × 12' White Pro-Rib® steel panel</td><td>Step 2 — back wall (cut to 6')</td><td class="numeric">2</td><td class="numeric">$48.45</td><td class="numeric">$96.90</td></tr>
+              <tr><td>Black steel</td><td>36" × 12' Midnight Black Pro-Rib® steel panel</td><td>Step 3 — roof (cut to 6')</td><td class="numeric">2</td><td class="numeric">$48.45</td><td class="numeric">$96.90</td></tr>
+              <tr><td>Bolts</td><td>Grip Fast® 3/8" × 3½" hex bolts (2-pack) + nuts/washers</td><td>Step 2 — 12 floor-rim tails</td><td class="numeric">6 packs</td><td class="numeric">$1.79</td><td class="numeric">~$14.74</td></tr>
+              <tr><td>Washers</td><td>Midwest Fastener® 3/8" bonded sealing washer</td><td>Step 2 — 12 floor-rim seals</td><td class="numeric">12</td><td class="numeric">$0.59</td><td class="numeric">$7.08</td></tr>
+              <tr><td>Bolts</td><td>Grip Fast® 3/8" × 3½" galvanized carriage bolts (2-pack) + washers/nuts</td><td>Step 2 seams (12) + Step 3 (10) = 22</td><td class="numeric">11 packs</td><td class="numeric">$1.79</td><td class="numeric">~$27.69</td></tr>
+              <tr><td>Screws</td><td>Pro-Grip #10 × 1½" white roof/siding screws (1 lb)</td><td>Step 2 — white walls</td><td class="numeric">1 lb</td><td class="numeric">$19.99</td><td class="numeric">$19.99</td></tr>
+              <tr><td>Screws</td><td>Grip Fast® #10 × 1½" Midnight Black pole-barn screws (1 lb)</td><td>Step 3 — black roof</td><td class="numeric">1 lb</td><td class="numeric">$12.99</td><td class="numeric">$12.99</td></tr>
+              <tr><td>Screws</td><td>Grip Fast® #9 × 3" exterior deck screws (1 lb)</td><td>Steps 1, 2, and 3</td><td class="numeric">2 lbs</td><td class="numeric">$8.97</td><td class="numeric">$17.94</td></tr>
+              <tr><td>Foundation</td><td>2×8×16 solid concrete blocks (or deck blocks)</td><td>Step 1 — leveling (optional)</td><td class="numeric">6</td><td class="numeric">$1.59</td><td class="numeric">$9.54</td></tr>
+              <tr><td>Option A</td><td>Side door add-on: lumber, three 6" T-hinges, hasp, and pull</td><td>Option A — 36" side door</td><td class="numeric">1 kit</td><td class="numeric">$42.56</td><td class="numeric">$42.56</td></tr>
+              <tr><td>Option B</td><td>36" × 3' clear Pro-Sky™ polycarbonate panel</td><td>Option B — front sidelights</td><td class="numeric">2</td><td class="numeric">$14.99</td><td class="numeric">$29.98</td></tr>
+            </tbody>
+            <tfoot>
+              <tr><td colspan="5">Base box subtotal (before tax / noted 11% rebate)</td><td class="numeric price-total">$780.20</td></tr>
+              <tr><td colspan="5">Both options add-on total</td><td class="numeric price-total">$72.54</td></tr>
+            </tfoot>
+          </table>
+        </div>
+        <div class="grand-total">
+          <span>Estimated total with selected options (before tax / noted 11% rebate)</span>
+          <output id="estimate" aria-live="polite">$780.20</output>
+        </div>
+        <p style="margin-top: 10px; color: var(--muted); font-size: 0.86rem">Prices and availability are copied from the photographed estimate; verify current product details and pricing before purchasing.</p>
+        <div class="transport">
+          <p><strong>Truck Pack &amp; Weight Summary (9 flat pieces, ~625 lbs total):</strong> 1 floor (~140 lbs) + 6 wall panels (~55–68 lbs each, ~366 lbs subtotal) + 2 roof cassettes (~60 lbs each, ~120 lbs subtotal). The source plan says the modules stack flat in a pickup bed; check your vehicle's actual payload and tie-down requirements.</p>
+        </div>
+        <div class="warning">
+          <p><strong>Build note:</strong> This page recreates the photographed plan, not an engineered or permit-ready drawing. Verify dimensions, connections, anchoring, and material quantities for your site and local requirements, including wind and snow loads.</p>
+        </div>
+      </section>
+
+      <section class="card" aria-labelledby="source-photos-title">
+        <h2 id="source-photos-title">Original Plan Photos</h2>
+        <p>Keep these local reference photos handy for the original diagrams, cut tables, and estimate details.</p>
+        <details class="photos">
+          <summary>Show all 9 original plan photos</summary>
+          <div class="photo-grid">
+            <figure><a href="IMG_6416.jpeg"><img src="IMG_6416.jpeg" alt="Original plan overview and finished shed elevations" loading="lazy" decoding="async"></a><figcaption>01 · Overview and finished elevations</figcaption></figure>
+            <figure><a href="IMG_6417.jpeg"><img src="IMG_6417.jpeg" alt="Original floor frame and front wall panel cut list" loading="lazy" decoding="async"></a><figcaption>02 · Floor and front wall panels</figcaption></figure>
+            <figure><a href="IMG_6418.jpeg"><img src="IMG_6418.jpeg" alt="Original wall frame assembly and back panel cut list" loading="lazy" decoding="async"></a><figcaption>03 · Wall panel layouts and assembly</figcaption></figure>
+            <figure><a href="IMG_6419.jpeg"><img src="IMG_6419.jpeg" alt="Original roof cassette framing and assembly details" loading="lazy" decoding="async"></a><figcaption>04 · Roof cassette details</figcaption></figure>
+            <figure><a href="IMG_6420.jpeg"><img src="IMG_6420.jpeg" alt="Original side door option diagram and hardware notes" loading="lazy" decoding="async"></a><figcaption>05 · Side door option</figcaption></figure>
+            <figure><a href="IMG_6421.jpeg"><img src="IMG_6421.jpeg" alt="Original front sidelight option layout" loading="lazy" decoding="async"></a><figcaption>06 · Clear sidelight option</figcaption></figure>
+            <figure><a href="IMG_6422.jpeg"><img src="IMG_6422.jpeg" alt="Original Menards materials price estimate" loading="lazy" decoding="async"></a><figcaption>07 · Materials and prices</figcaption></figure>
+            <figure><a href="IMG_6423.jpeg"><img src="IMG_6423.jpeg" alt="Original materials total and truck pack weight summary" loading="lazy" decoding="async"></a><figcaption>08 · Total estimate and transport notes</figcaption></figure>
+            <figure><a href="IMG_6424.jpeg"><img src="IMG_6424.jpeg" alt="Original final plan page notes" loading="lazy" decoding="async"></a><figcaption>09 · Final plan notes</figcaption></figure>
+          </div>
+        </details>
+      </section>
+      <p class="footer">Modular Shed / Chicken Coop · 8' × 4' Knock-Down Box · V5</p>
+    </main>
+
+    <script>
+      const baseEstimate = 780.20;
+      const estimateOutput = document.querySelector("#estimate");
+      const optionInputs = document.querySelectorAll(".option-toggle");
+      const currency = new Intl.NumberFormat("en-US", {
+        style: "currency",
+        currency: "USD"
+      });
+
+      function updateEstimate() {
+        const total = [...optionInputs].reduce((sum, input) => {
+          return sum + (input.checked ? Number(input.dataset.cost) : 0);
+        }, baseEstimate);
+
+        estimateOutput.textContent = currency.format(total);
+      }
+
+      optionInputs.forEach((input) => input.addEventListener("change", updateEstimate));
+    </script>
+  </body>
+</html>
