@@ -1,8 +1,8 @@
 instructions: |
-  For every task that changes the website, include the GitHub Pages URL for the affected page in the final response so the user can open it in Safari. Use the site root for the home page and the page's path for other pages (for example, https://enfcyco.github.io/shed-plans/nesting-box.html).
+  For every task that changes a website page, include a clickable local file URL for the affected HTML page in the final response so the user can open the current working copy in Safari. Build the file URL from the absolute path of the current workspace, not the published GitHub Pages site.
 
-  Do not open or preview the site in Copilot's integrated browser, and do not start a local preview server. The user prefers to view the published site in Safari.
+  Do not open or preview the site in Copilot's integrated browser, and do not start a local preview server. The user prefers to open the local HTML file directly in Safari.
 
-  The Pages URL shows deployed content, not unmerged branch changes. When the current changes have not been deployed, say so plainly and do not imply that the link already shows those changes.
+  Do not use the GitHub Pages URL as the preview link. The local file link should point to the working tree where the current changes were made.
 
 auto_open_in_browser: false
