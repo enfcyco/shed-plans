@@ -1,0 +1,8 @@
+instructions: |
+  For every task that changes a website page, include a clickable local file URL for the affected HTML page in the final response so the user can open the current working copy in Safari. Build the file URL from the absolute path of the current workspace, not the published GitHub Pages site.
+
+  Do not open or preview the site in Copilot's integrated browser, and do not start a local preview server. The user prefers to open the local HTML file directly in Safari.
+
+  Do not use the GitHub Pages URL as the preview link. The local file link should point to the working tree where the current changes were made.
+
+auto_open_in_browser: false

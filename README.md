@@ -19,6 +19,7 @@ The repository includes a GitHub Actions workflow that publishes the site whenev
 
 ## Files
 
-- `index.html` — the shed plan and drawings.
+- `index.html` — the shed plan, drawings, and add-on links.
+- `nesting-box.html` — concept dimensions and layout for the triple nest box add-on.
 - `IMG_*.jpeg` — reference photos used by the plan.
 - `.github/workflows/pages.yml` — GitHub Pages deployment workflow.
